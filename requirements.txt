@@ -1,0 +1,17 @@
+# Streamlit
+pydantic
+typing
+streamlit
+
+# Data ingestion
+pandas
+qdrant-client
+sentence-transformers
+openpyxl
+
+
+groq
+qdrant-client
+sentence-transformers
+python-dotenv
+tqdm
